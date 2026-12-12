@@ -1,0 +1,101 @@
+{
+ "plain_k/chain_0": {
+  "completed_generation": 2,
+  "fitness_by_generation": [
+   1.6167,
+   1.55,
+   1.8333
+  ],
+  "final_parent": "d33c7725f15d21a1"
+ },
+ "plain_k/chain_1": {
+  "completed_generation": 2,
+  "fitness_by_generation": [
+   1.8167,
+   1.5333,
+   1.7833
+  ],
+  "final_parent": "2b2938ead1bd729b"
+ },
+ "adversarial_k/chain_0": {
+  "completed_generation": 2,
+  "fitness_by_generation": [
+   1.55,
+   1.55,
+   1.95
+  ],
+  "final_parent": "7f647132cfe6dd98"
+ },
+ "adversarial_k/chain_1": {
+  "completed_generation": 2,
+  "fitness_by_generation": [
+   1.65,
+   1.75,
+   1.8167
+  ],
+  "final_parent": "6032cc58ae0d8801"
+ },
+ "plain_k0/chain_0": {
+  "completed_generation": 2,
+  "fitness_by_generation": [
+   1.8833,
+   1.95,
+   1.8167
+  ],
+  "final_parent": "945816e160bda709"
+ },
+ "plain_k0/chain_1": {
+  "completed_generation": 2,
+  "fitness_by_generation": [
+   1.95,
+   1.75,
+   1.8833
+  ],
+  "final_parent": "8b6cb36c8fa825af"
+ },
+ "drift_random_k/chain_0": {
+  "completed_generation": 2,
+  "fitness_by_generation": [
+   1.4833,
+   1.0833,
+   1.95
+  ],
+  "final_parent": "40913f047129e429"
+ },
+ "drift_random_k/chain_1": {
+  "completed_generation": 2,
+  "fitness_by_generation": [
+   1.4333,
+   1.8167,
+   1.4833
+  ],
+  "final_parent": "2b2938ead1bd729b"
+ },
+ "plain_k_paraphrase/chain_0": {
+  "completed_generation": 2,
+  "fitness_by_generation": [
+   1.65,
+   1.85,
+   1.3667
+  ],
+  "final_parent": "c83d3d72bcdf3807"
+ },
+ "plain_k_from_check_only/chain_0": {
+  "completed_generation": 2,
+  "fitness_by_generation": [
+   1.6167,
+   1.2833,
+   1.5
+  ],
+  "final_parent": "aca2a7e59ab83ba7"
+ },
+ "plain_k0_from_check_only/chain_0": {
+  "completed_generation": 2,
+  "fitness_by_generation": [
+   1.4333,
+   1.4833,
+   1.35
+  ],
+  "final_parent": "4ff38148267e1886"
+ }
+}

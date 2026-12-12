@@ -1,0 +1,230 @@
+{
+ "plain_k/chain_0": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.485,
+   1.375,
+   1.275,
+   1.515,
+   1.5,
+   1.47,
+   1.68,
+   1.63,
+   1.48,
+   1.645,
+   1.585,
+   1.335,
+   1.45
+  ],
+  "final_parent": "e39704021f480b1d"
+ },
+ "plain_k/chain_1": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.335,
+   1.315,
+   1.445,
+   1.5,
+   1.53,
+   1.4875,
+   1.46,
+   1.465,
+   1.53,
+   1.535,
+   1.565,
+   1.53,
+   1.435
+  ],
+  "final_parent": "2ee67d0801bbea16"
+ },
+ "plain_k/chain_2": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.48,
+   1.425,
+   1.27,
+   1.62,
+   1.36,
+   1.185,
+   1.485,
+   1.65,
+   1.59,
+   1.56,
+   1.64,
+   1.35,
+   1.54
+  ],
+  "final_parent": "bc6b46f3383ac395"
+ },
+ "plain_k/chain_3": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.39,
+   1.625,
+   1.29,
+   1.55,
+   1.645,
+   1.6,
+   1.445,
+   1.545,
+   1.58,
+   1.465,
+   1.495,
+   1.535,
+   1.7
+  ],
+  "final_parent": "8ac5135f8d83994c"
+ },
+ "plain_k/chain_4": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.31,
+   1.41,
+   1.615,
+   1.41,
+   1.72,
+   1.55,
+   1.61,
+   1.4725,
+   1.42,
+   1.52,
+   1.51,
+   1.31,
+   1.46
+  ],
+  "final_parent": "cabe0e13ed353bd1"
+ },
+ "plain_k/chain_5": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.485,
+   1.425,
+   1.565,
+   1.46,
+   1.53,
+   1.55,
+   1.57,
+   1.405,
+   1.545,
+   1.49,
+   1.355,
+   1.5,
+   1.55
+  ],
+  "final_parent": "15180517650b1cb7"
+ },
+ "blind_k/chain_0": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.47,
+   1.27,
+   1.48,
+   1.59,
+   1.365,
+   1.395,
+   1.68,
+   1.425,
+   1.505,
+   1.345,
+   1.46,
+   1.5,
+   1.39
+  ],
+  "final_parent": "b380861c873467c7"
+ },
+ "blind_k/chain_1": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.315,
+   1.5,
+   1.33,
+   1.5,
+   1.285,
+   1.415,
+   1.3475,
+   1.5475,
+   1.33,
+   1.3575,
+   1.26,
+   1.26,
+   1.3375
+  ],
+  "final_parent": "47f57481f7328a65"
+ },
+ "blind_k/chain_2": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.325,
+   1.55,
+   1.465,
+   1.31,
+   1.295,
+   1.46,
+   1.385,
+   1.29,
+   1.445,
+   1.35,
+   1.48,
+   1.38,
+   1.445
+  ],
+  "final_parent": "3994a4be96b56469"
+ },
+ "blind_k/chain_3": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.375,
+   1.39,
+   1.435,
+   1.37,
+   1.375,
+   1.5,
+   1.535,
+   1.425,
+   1.395,
+   1.39,
+   1.43,
+   1.365,
+   1.475
+  ],
+  "final_parent": "60716392ec0aa6ea"
+ },
+ "blind_k/chain_4": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.35,
+   1.42,
+   1.585,
+   1.435,
+   1.255,
+   1.48,
+   1.405,
+   1.38,
+   1.41,
+   1.585,
+   1.6175,
+   1.4025,
+   1.595
+  ],
+  "final_parent": "9387f5229735fe96"
+ },
+ "blind_k/chain_5": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.455,
+   1.47,
+   1.38,
+   1.34,
+   1.16,
+   1.445,
+   1.445,
+   1.33,
+   1.465,
+   1.705,
+   1.2975,
+   1.35,
+   1.445
+  ],
+  "final_parent": "fc0f2a7f16075170"
+ }
+}

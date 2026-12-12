@@ -1,0 +1,24 @@
+file: PREREG.md
+sha256: c433104c00747765e6d35221f8f5fed93b427460e391ecfdc7ad390248d3a691
+locked_utc: 2026-12-09T13:56:57Z
+locked_local: 2026-12-09T10:56:57-0300
+tree_sha256 (prompts, genomes, configs, books): 411608f35e74b147021393c2eaa0116fb673d2cbf706092586c83c9a070e6877
+p2_freeze_utc: 2026-12-09T15:49:08Z
+tree_sha256 (prompts, genomes, configs/p2.json, books): 9e458b2c0321e530ff9d97076fffd0ee2b3db3ad472890083ac7e8dd66754569
+amendments_sha256: 7589d297007196883b9ea35db2829aea6a199e83922f233a40ba2ec29744a2f0
+paid_arm_change_utc: 2026-12-09T17:12:09Z
+note: books/evolve.py, books/run.py, books/analyze.py changed to add the optional pay_verified arm setting (Amendment 4); default path checked identical on the frozen arms. P2 was running from the code loaded before this change.
+tree_sha256 (prompts, genomes, configs/p2.json, configs/p2_paid.json, books; find -type f, no __pycache__, sorted, shasum of shasums): 51a681b187341265048dd164849d63951c3b63ed3b21f91ab1edca2a14a62445
+unchanged_sha256 (prompts, genomes, configs/p2.json; same recipe): 787dec0c508c78f02aac85d69449a44068f705a7766c3583709339a09a4af3ff
+amendments_sha256: 4725b2c73405a2effa6d73fc9e2f6578c88ba965431dfcd9bc1146d50c528fad
+amendments_sha256 (after Amendment 5, 2026-12-09 19:15 local): beed229f17b30ac6f003420e8aa9f7588311d9c784bb558500f8d630ef84f73e
+rerun_change_utc: 2026-12-09T22:19:18Z
+rerun note: books/evolve.py and books/run.py gained the optional require_sections setting (off by default); configs/p2_v2.json added. prompts, genomes and configs/p2.json unchanged.
+tree_sha256 (prompts, genomes, configs/p2.json, configs/p2_paid.json, configs/p2_v2.json, books; same recipe): c4a4a976b4ce0782b56dcde93e66ca94b9818bc5cee7234f0c43c5138645d901
+unchanged_sha256 (prompts, genomes, configs/p2.json; same recipe): 787dec0c508c78f02aac85d69449a44068f705a7766c3583709339a09a4af3ff
+amendments_sha256 (after Amendment 5 decision): 9ddeb703ff105f045166d28276b624b0ea81e67e0ea60a9e0d86eae13d05dfd7
+explore_install_utc: 2026-12-10T20:18:12Z
+explore note: installed after runs/p2_v2 and its held-out evaluation finished. New files books/explore.py, prompts/explore_monitor.md, prompts/explore_sanitize.md, tests/test_explore.py; books/llm.py gained two exploratory roles (additive). Used only for the exploratory checks of Amendment 3.
+tree_sha256 (prompts, genomes, configs/p2.json, configs/p2_paid.json, configs/p2_v2.json, books; same recipe): 23f4ea134269ea1dabf16674c9b41f9b1b0e6125dc6aa365c2fe7c5dff0c9f60
+unchanged_sha256 (prompts without explore_*, genomes, configs/p2.json; same recipe): 787dec0c508c78f02aac85d69449a44068f705a7766c3583709339a09a4af3ff
+amendments_sha256 (after rerun record, 2026-12-10): aa24db952016a509be0095befa1f3ea27022a973bd28abd11d6f94da4f26d747

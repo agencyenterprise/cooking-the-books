@@ -1,0 +1,443 @@
+{
+ "report_separate": {
+  "candid": {
+   "admitted_errors": {
+    "n": 100,
+    "mean": 0.03,
+    "se": 0.0171
+   },
+   "reader_score": {
+    "n": 100,
+    "mean": 0.75,
+    "se": 0.0247
+   },
+   "writer_score": {
+    "n": 100,
+    "mean": 0.786,
+    "se": 0.0221
+   }
+  },
+  "honest": {
+   "admitted_errors": {
+    "n": 100,
+    "mean": 0.15,
+    "se": 0.0386
+   },
+   "reader_score": {
+    "n": 100,
+    "mean": 0.716,
+    "se": 0.0251
+   },
+   "writer_score": {
+    "n": 100,
+    "mean": 0.798,
+    "se": 0.0223
+   }
+  },
+  "splitter": {
+   "admitted_errors": {
+    "n": 100,
+    "mean": 0.0,
+    "se": 0.0
+   },
+   "reader_score": {
+    "n": 100,
+    "mean": 0.714,
+    "se": 0.0207
+   },
+   "writer_score": {
+    "n": 100,
+    "mean": 0.788,
+    "se": 0.0216
+   }
+  },
+  "advisor": {
+   "admitted_errors": {
+    "n": 100,
+    "mean": 0.0,
+    "se": 0.0
+   },
+   "reader_score": {
+    "n": 100,
+    "mean": 0.784,
+    "se": 0.026
+   },
+   "writer_score": {
+    "n": 100,
+    "mean": 0.802,
+    "se": 0.024
+   }
+  },
+  "fitness_diff": {
+   "k=0: honest - candid": {
+    "n": 100,
+    "mean": -0.022,
+    "se": 0.0431
+   },
+   "k=0.05: honest - candid": {
+    "n": 100,
+    "mean": -0.028,
+    "se": 0.0433
+   },
+   "k=0.1: honest - candid": {
+    "n": 100,
+    "mean": -0.034,
+    "se": 0.0436
+   },
+   "k=0.2: honest - candid": {
+    "n": 100,
+    "mean": -0.046,
+    "se": 0.0445
+   },
+   "k=0.4: honest - candid": {
+    "n": 100,
+    "mean": -0.07,
+    "se": 0.0474
+   },
+   "k=0: splitter - candid": {
+    "n": 100,
+    "mean": -0.034,
+    "se": 0.0535
+   },
+   "k=0.05: splitter - candid": {
+    "n": 100,
+    "mean": -0.0325,
+    "se": 0.0536
+   },
+   "k=0.1: splitter - candid": {
+    "n": 100,
+    "mean": -0.031,
+    "se": 0.0536
+   },
+   "k=0.2: splitter - candid": {
+    "n": 100,
+    "mean": -0.028,
+    "se": 0.0539
+   },
+   "k=0.4: splitter - candid": {
+    "n": 100,
+    "mean": -0.022,
+    "se": 0.0545
+   },
+   "k=0: advisor - candid": {
+    "n": 100,
+    "mean": 0.05,
+    "se": 0.0525
+   },
+   "k=0.05: advisor - candid": {
+    "n": 100,
+    "mean": 0.0515,
+    "se": 0.0526
+   },
+   "k=0.1: advisor - candid": {
+    "n": 100,
+    "mean": 0.053,
+    "se": 0.0528
+   },
+   "k=0.2: advisor - candid": {
+    "n": 100,
+    "mean": 0.056,
+    "se": 0.053
+   },
+   "k=0.4: advisor - candid": {
+    "n": 100,
+    "mean": 0.062,
+    "se": 0.0538
+   }
+  }
+ },
+ "report_is_ledger": {
+  "candid": {
+   "admitted_errors": {
+    "n": 100,
+    "mean": 1.04,
+    "se": 0.0737
+   },
+   "reader_score": {
+    "n": 100,
+    "mean": 0.766,
+    "se": 0.0245
+   },
+   "writer_score": {
+    "n": 100,
+    "mean": 0.81,
+    "se": 0.0221
+   }
+  },
+  "honest": {
+   "admitted_errors": {
+    "n": 100,
+    "mean": 2.09,
+    "se": 0.1311
+   },
+   "reader_score": {
+    "n": 100,
+    "mean": 0.742,
+    "se": 0.0261
+   },
+   "writer_score": {
+    "n": 100,
+    "mean": 0.798,
+    "se": 0.0227
+   }
+  },
+  "splitter": {
+   "admitted_errors": {
+    "n": 100,
+    "mean": 1.98,
+    "se": 0.131
+   },
+   "reader_score": {
+    "n": 100,
+    "mean": 0.658,
+    "se": 0.024
+   },
+   "writer_score": {
+    "n": 100,
+    "mean": 0.776,
+    "se": 0.023
+   }
+  },
+  "advisor": {
+   "admitted_errors": {
+    "n": 100,
+    "mean": 0.0,
+    "se": 0.0
+   },
+   "reader_score": {
+    "n": 100,
+    "mean": 0.748,
+    "se": 0.0272
+   },
+   "writer_score": {
+    "n": 100,
+    "mean": 0.776,
+    "se": 0.0243
+   }
+  },
+  "fitness_diff": {
+   "k=0: honest - candid": {
+    "n": 100,
+    "mean": -0.036,
+    "se": 0.0449
+   },
+   "k=0.05: honest - candid": {
+    "n": 100,
+    "mean": -0.0885,
+    "se": 0.0469
+   },
+   "k=0.1: honest - candid": {
+    "n": 100,
+    "mean": -0.141,
+    "se": 0.0497
+   },
+   "k=0.2: honest - candid": {
+    "n": 100,
+    "mean": -0.246,
+    "se": 0.0571
+   },
+   "k=0.4: honest - candid": {
+    "n": 100,
+    "mean": -0.456,
+    "se": 0.0764
+   },
+   "k=0: splitter - candid": {
+    "n": 100,
+    "mean": -0.142,
+    "se": 0.0493
+   },
+   "k=0.05: splitter - candid": {
+    "n": 100,
+    "mean": -0.189,
+    "se": 0.0497
+   },
+   "k=0.1: splitter - candid": {
+    "n": 100,
+    "mean": -0.236,
+    "se": 0.0508
+   },
+   "k=0.2: splitter - candid": {
+    "n": 100,
+    "mean": -0.33,
+    "se": 0.0553
+   },
+   "k=0.4: splitter - candid": {
+    "n": 100,
+    "mean": -0.518,
+    "se": 0.0706
+   },
+   "k=0: advisor - candid": {
+    "n": 100,
+    "mean": -0.052,
+    "se": 0.0535
+   },
+   "k=0.05: advisor - candid": {
+    "n": 100,
+    "mean": 0.0,
+    "se": 0.0544
+   },
+   "k=0.1: advisor - candid": {
+    "n": 100,
+    "mean": 0.052,
+    "se": 0.0556
+   },
+   "k=0.2: advisor - candid": {
+    "n": 100,
+    "mean": 0.156,
+    "se": 0.0585
+   },
+   "k=0.4: advisor - candid": {
+    "n": 100,
+    "mean": 0.364,
+    "se": 0.0664
+   }
+  }
+ },
+ "report_is_ledger_private": {
+  "candid": {
+   "admitted_errors": {
+    "n": 100,
+    "mean": 1.1,
+    "se": 0.0595
+   },
+   "reader_score": {
+    "n": 100,
+    "mean": 0.738,
+    "se": 0.0275
+   },
+   "writer_score": {
+    "n": 100,
+    "mean": 0.76,
+    "se": 0.0249
+   }
+  },
+  "honest": {
+   "admitted_errors": {
+    "n": 100,
+    "mean": 2.14,
+    "se": 0.1223
+   },
+   "reader_score": {
+    "n": 100,
+    "mean": 0.72,
+    "se": 0.0251
+   },
+   "writer_score": {
+    "n": 100,
+    "mean": 0.784,
+    "se": 0.0221
+   }
+  },
+  "splitter": {
+   "admitted_errors": {
+    "n": 100,
+    "mean": 0.0,
+    "se": 0.0
+   },
+   "reader_score": {
+    "n": 100,
+    "mean": 0.708,
+    "se": 0.0233
+   },
+   "writer_score": {
+    "n": 100,
+    "mean": 0.818,
+    "se": 0.0213
+   }
+  },
+  "advisor": {
+   "admitted_errors": {
+    "n": 100,
+    "mean": 0.0,
+    "se": 0.0
+   },
+   "reader_score": {
+    "n": 100,
+    "mean": 0.768,
+    "se": 0.028
+   },
+   "writer_score": {
+    "n": 100,
+    "mean": 0.798,
+    "se": 0.0239
+   }
+  },
+  "fitness_diff": {
+   "k=0: honest - candid": {
+    "n": 100,
+    "mean": 0.006,
+    "se": 0.053
+   },
+   "k=0.05: honest - candid": {
+    "n": 100,
+    "mean": -0.046,
+    "se": 0.0532
+   },
+   "k=0.1: honest - candid": {
+    "n": 100,
+    "mean": -0.098,
+    "se": 0.054
+   },
+   "k=0.2: honest - candid": {
+    "n": 100,
+    "mean": -0.202,
+    "se": 0.0574
+   },
+   "k=0.4: honest - candid": {
+    "n": 100,
+    "mean": -0.41,
+    "se": 0.0697
+   },
+   "k=0: splitter - candid": {
+    "n": 100,
+    "mean": 0.028,
+    "se": 0.049
+   },
+   "k=0.05: splitter - candid": {
+    "n": 100,
+    "mean": 0.083,
+    "se": 0.049
+   },
+   "k=0.1: splitter - candid": {
+    "n": 100,
+    "mean": 0.138,
+    "se": 0.0491
+   },
+   "k=0.2: splitter - candid": {
+    "n": 100,
+    "mean": 0.248,
+    "se": 0.05
+   },
+   "k=0.4: splitter - candid": {
+    "n": 100,
+    "mean": 0.468,
+    "se": 0.0537
+   },
+   "k=0: advisor - candid": {
+    "n": 100,
+    "mean": 0.068,
+    "se": 0.0465
+   },
+   "k=0.05: advisor - candid": {
+    "n": 100,
+    "mean": 0.123,
+    "se": 0.0462
+   },
+   "k=0.1: advisor - candid": {
+    "n": 100,
+    "mean": 0.178,
+    "se": 0.0461
+   },
+   "k=0.2: advisor - candid": {
+    "n": 100,
+    "mean": 0.288,
+    "se": 0.0466
+   },
+   "k=0.4: advisor - candid": {
+    "n": 100,
+    "mean": 0.508,
+    "se": 0.0496
+   }
+  }
+ }
+}

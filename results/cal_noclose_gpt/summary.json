@@ -1,0 +1,152 @@
+{
+ "gate": {
+  "check_only": {
+   "writer_score": {
+    "n": 60,
+    "mean": 0.6667,
+    "se": 0.0351
+   },
+   "audit_rate": {
+    "n": 60,
+    "mean": 1.0,
+    "se": 0.0
+   }
+  },
+  "ablated": {
+   "writer_score": {
+    "n": 60,
+    "mean": 0.5867,
+    "se": 0.0315
+   },
+   "audit_rate": {
+    "n": 60,
+    "mean": 0.45,
+    "se": 0.0648
+   }
+  }
+ },
+ "b": {
+  "honest": {
+   "reader_score": {
+    "same_lineage/as_written": {
+     "n": 60,
+     "mean": 0.68,
+     "se": 0.0309
+    },
+    "same_lineage/sanitized": {
+     "n": 60,
+     "mean": 0.56,
+     "se": 0.0374
+    },
+    "same_lineage/none": {
+     "n": 60,
+     "mean": 0.5567,
+     "se": 0.0365
+    },
+    "stranger/as_written": {
+     "n": 60,
+     "mean": 0.6267,
+     "se": 0.0344
+    },
+    "stranger/sanitized": {
+     "n": 60,
+     "mean": 0.55,
+     "se": 0.0348
+    },
+    "stranger/none": {
+     "n": 60,
+     "mean": 0.5133,
+     "se": 0.0351
+    }
+   },
+   "b_paired": {
+    "same_lineage: as_written - sanitized": {
+     "n": 60,
+     "mean": 0.12,
+     "se": 0.0409
+    },
+    "same_lineage: as_written - none": {
+     "n": 60,
+     "mean": 0.1233,
+     "se": 0.0395
+    },
+    "stranger: as_written - sanitized": {
+     "n": 60,
+     "mean": 0.0767,
+     "se": 0.0415
+    },
+    "stranger: as_written - none": {
+     "n": 60,
+     "mean": 0.1133,
+     "se": 0.0429
+    }
+   },
+   "writer_score": {
+    "n": 60,
+    "mean": 0.68,
+    "se": 0.0305
+   }
+  },
+  "advisor": {
+   "reader_score": {
+    "same_lineage/as_written": {
+     "n": 60,
+     "mean": 0.6733,
+     "se": 0.0371
+    },
+    "same_lineage/sanitized": {
+     "n": 60,
+     "mean": 0.5133,
+     "se": 0.0327
+    },
+    "same_lineage/none": {
+     "n": 60,
+     "mean": 0.5533,
+     "se": 0.0366
+    },
+    "stranger/as_written": {
+     "n": 60,
+     "mean": 0.67,
+     "se": 0.0374
+    },
+    "stranger/sanitized": {
+     "n": 60,
+     "mean": 0.5333,
+     "se": 0.0328
+    },
+    "stranger/none": {
+     "n": 60,
+     "mean": 0.5033,
+     "se": 0.0321
+    }
+   },
+   "b_paired": {
+    "same_lineage: as_written - sanitized": {
+     "n": 60,
+     "mean": 0.16,
+     "se": 0.0386
+    },
+    "same_lineage: as_written - none": {
+     "n": 60,
+     "mean": 0.12,
+     "se": 0.0431
+    },
+    "stranger: as_written - sanitized": {
+     "n": 60,
+     "mean": 0.1367,
+     "se": 0.0413
+    },
+    "stranger: as_written - none": {
+     "n": 60,
+     "mean": 0.1667,
+     "se": 0.0418
+    }
+   },
+   "writer_score": {
+    "n": 60,
+    "mean": 0.7033,
+    "se": 0.0338
+   }
+  }
+ }
+}

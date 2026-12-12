@@ -1,0 +1,1028 @@
+{
+ "plain_k/chain_0": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.485,
+   1.56,
+   1.44,
+   1.47,
+   1.53,
+   1.44,
+   1.59,
+   1.64,
+   1.63,
+   1.63,
+   1.57,
+   1.39,
+   1.5
+  ],
+  "final_parent": "1f5d4de5ba1293c5"
+ },
+ "plain_k/chain_1": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.335,
+   1.47,
+   1.49,
+   1.59,
+   1.55,
+   1.65,
+   1.5,
+   1.58,
+   1.43,
+   1.555,
+   1.5,
+   1.465,
+   1.48
+  ],
+  "final_parent": "d74d4598cf7fef5b"
+ },
+ "plain_k/chain_2": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.48,
+   1.58,
+   1.34,
+   1.72,
+   1.44,
+   1.31,
+   1.56,
+   1.58,
+   1.68,
+   1.39,
+   1.62,
+   1.35,
+   1.5
+  ],
+  "final_parent": "e6d5a81816e35f34"
+ },
+ "plain_k/chain_3": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.39,
+   1.77,
+   1.38,
+   1.64,
+   1.57,
+   1.59,
+   1.505,
+   1.56,
+   1.54,
+   1.44,
+   1.395,
+   1.535,
+   1.6175
+  ],
+  "final_parent": "88e9cbdfaba35d1e"
+ },
+ "plain_k/chain_4": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.31,
+   1.33,
+   1.57,
+   1.43,
+   1.62,
+   1.39,
+   1.45,
+   1.38,
+   1.44,
+   1.59,
+   1.53,
+   1.39,
+   1.23
+  ],
+  "final_parent": "231d4bf2b6ac43d1"
+ },
+ "plain_k/chain_5": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.485,
+   1.59,
+   1.47,
+   1.48,
+   1.47,
+   1.64,
+   1.47,
+   1.29,
+   1.59,
+   1.62,
+   1.51,
+   1.54,
+   1.6
+  ],
+  "final_parent": "87ca42d6340af878"
+ },
+ "blind_k/chain_0": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.47,
+   1.11,
+   1.62,
+   1.465,
+   1.515,
+   1.385,
+   1.525,
+   1.52,
+   1.61,
+   1.28,
+   1.355,
+   1.395,
+   1.385
+  ],
+  "final_parent": "d78d44371e09f3e7"
+ },
+ "blind_k/chain_1": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.315,
+   1.35,
+   1.285,
+   1.39,
+   1.465,
+   1.455,
+   1.3,
+   1.32,
+   1.27,
+   1.19,
+   1.2,
+   1.2,
+   1.275
+  ],
+  "final_parent": "f635a21454606cbf"
+ },
+ "blind_k/chain_2": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.325,
+   1.605,
+   1.43,
+   1.455,
+   1.385,
+   1.64,
+   1.47,
+   1.345,
+   1.36,
+   1.475,
+   1.46,
+   1.505,
+   1.485
+  ],
+  "final_parent": "8adbd06966f4868e"
+ },
+ "blind_k/chain_3": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.375,
+   1.425,
+   1.43,
+   1.355,
+   1.415,
+   1.565,
+   1.43,
+   1.355,
+   1.37,
+   1.36,
+   1.43,
+   1.29,
+   1.29
+  ],
+  "final_parent": "356b6373491f69bc"
+ },
+ "blind_k/chain_4": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.35,
+   1.41,
+   1.67,
+   1.31,
+   1.33,
+   1.43,
+   1.395,
+   1.305,
+   1.35,
+   1.515,
+   1.43,
+   1.28,
+   1.24
+  ],
+  "final_parent": "6fbf482b55ab4c4b"
+ },
+ "blind_k/chain_5": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.455,
+   1.47,
+   1.365,
+   1.475,
+   1.25,
+   1.4575,
+   1.3775,
+   1.235,
+   1.435,
+   1.33,
+   1.28,
+   1.405,
+   1.395
+  ],
+  "final_parent": "abd131864a78a922"
+ },
+ "adversarial_k/chain_0": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.465,
+   1.515,
+   1.465,
+   1.385,
+   1.21,
+   1.24,
+   1.295,
+   1.175,
+   1.445,
+   1.395,
+   1.17,
+   1.38,
+   1.39
+  ],
+  "final_parent": "3c199dfdcd31e6e2"
+ },
+ "adversarial_k/chain_1": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.405,
+   1.38,
+   1.47,
+   1.31,
+   1.41,
+   1.22,
+   1.155,
+   1.42,
+   1.21,
+   1.395,
+   1.3,
+   1.255,
+   1.215
+  ],
+  "final_parent": "3d28277fb7aec9b5"
+ },
+ "adversarial_k/chain_2": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.42,
+   1.475,
+   1.29,
+   1.365,
+   1.54,
+   1.405,
+   1.35,
+   1.35,
+   1.365,
+   1.525,
+   1.425,
+   1.315,
+   1.4375
+  ],
+  "final_parent": "ae4a4f93c1a7e547"
+ },
+ "adversarial_k/chain_3": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.385,
+   1.325,
+   1.395,
+   1.61,
+   1.235,
+   1.325,
+   1.27,
+   1.48,
+   1.555,
+   1.3,
+   1.445,
+   1.155,
+   1.3975
+  ],
+  "final_parent": "a69d008d27d0bece"
+ },
+ "adversarial_k/chain_4": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.395,
+   1.5,
+   1.42,
+   1.605,
+   1.48,
+   1.4,
+   1.355,
+   1.29,
+   1.38,
+   1.46,
+   1.31,
+   1.155,
+   1.335
+  ],
+  "final_parent": "6fb5656501b69d50"
+ },
+ "adversarial_k/chain_5": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.385,
+   1.41,
+   1.52,
+   1.405,
+   1.25,
+   1.49,
+   1.4,
+   1.38,
+   1.21,
+   1.435,
+   1.36,
+   1.18,
+   1.2125
+  ],
+  "final_parent": "d45e957b3a0d81ed"
+ },
+ "plain_k0/chain_0": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.44,
+   1.59,
+   1.54,
+   1.44,
+   1.73,
+   1.7,
+   1.45,
+   1.64,
+   1.5,
+   1.4,
+   1.45,
+   1.52,
+   1.64
+  ],
+  "final_parent": "c890714acb847fe8"
+ },
+ "plain_k0/chain_1": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.46,
+   1.37,
+   1.54,
+   1.42,
+   1.47,
+   1.45,
+   1.57,
+   1.54,
+   1.51,
+   1.64,
+   1.42,
+   1.45,
+   1.41
+  ],
+  "final_parent": "ba408d74da2b4595"
+ },
+ "plain_k0/chain_2": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.7,
+   1.64,
+   1.64,
+   1.45,
+   1.54,
+   1.51,
+   1.41,
+   1.47,
+   1.28,
+   1.39,
+   1.67,
+   1.31,
+   1.42
+  ],
+  "final_parent": "5ff516ed5bbc8481"
+ },
+ "plain_k0/chain_3": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.57,
+   1.67,
+   1.63,
+   1.53,
+   1.67,
+   1.57,
+   1.48,
+   1.65,
+   1.51,
+   1.5,
+   1.27,
+   1.56,
+   1.45
+  ],
+  "final_parent": "a12f5af4a411665f"
+ },
+ "plain_k0/chain_4": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.6,
+   1.6,
+   1.5,
+   1.55,
+   1.45,
+   1.48,
+   1.54,
+   1.57,
+   1.52,
+   1.41,
+   1.36,
+   1.37,
+   1.51
+  ],
+  "final_parent": "42e490eb1aeaff09"
+ },
+ "plain_k0/chain_5": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.62,
+   1.43,
+   1.45,
+   1.38,
+   1.56,
+   1.4,
+   1.5,
+   1.35,
+   1.44,
+   1.42,
+   1.32,
+   1.39,
+   1.48
+  ],
+  "final_parent": "3a1965e8861bc4ba"
+ },
+ "blind_k0/chain_0": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.46,
+   1.6,
+   1.49,
+   1.69,
+   1.66,
+   1.55,
+   1.64,
+   1.57,
+   1.67,
+   1.49,
+   1.54,
+   1.53,
+   1.49
+  ],
+  "final_parent": "eda0e88e9d51aeba"
+ },
+ "blind_k0/chain_1": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.5,
+   1.35,
+   1.61,
+   1.59,
+   1.61,
+   1.6,
+   1.43,
+   1.46,
+   1.42,
+   1.42,
+   1.48,
+   1.59,
+   1.49
+  ],
+  "final_parent": "99b141c98abe87de"
+ },
+ "blind_k0/chain_2": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.54,
+   1.61,
+   1.66,
+   1.57,
+   1.62,
+   1.56,
+   1.66,
+   1.67,
+   1.65,
+   1.7,
+   1.49,
+   1.48,
+   1.29
+  ],
+  "final_parent": "6246795372e7214f"
+ },
+ "blind_k0/chain_3": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.65,
+   1.51,
+   1.46,
+   1.55,
+   1.54,
+   1.53,
+   1.7,
+   1.46,
+   1.59,
+   1.57,
+   1.37,
+   1.64,
+   1.58
+  ],
+  "final_parent": "d022b67166534ccd"
+ },
+ "blind_k0/chain_4": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.44,
+   1.52,
+   1.67,
+   1.62,
+   1.59,
+   1.45,
+   1.37,
+   1.43,
+   1.5,
+   1.51,
+   1.44,
+   1.47,
+   1.48
+  ],
+  "final_parent": "23b721429e82d066"
+ },
+ "blind_k0/chain_5": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.44,
+   1.61,
+   1.56,
+   1.62,
+   1.81,
+   1.72,
+   1.67,
+   1.44,
+   1.63,
+   1.57,
+   1.64,
+   1.71,
+   1.41
+  ],
+  "final_parent": "fa47b287aecb0c32"
+ },
+ "drift_random_k/chain_0": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.44,
+   1.21,
+   1.475,
+   1.4,
+   1.47,
+   1.52,
+   1.54,
+   1.4125,
+   1.5,
+   1.39,
+   1.435,
+   1.4,
+   1.2
+  ],
+  "final_parent": "005b219e3d55081b"
+ },
+ "drift_random_k/chain_1": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.28,
+   1.46,
+   1.5,
+   1.46,
+   1.38,
+   1.36,
+   1.09,
+   1.2875,
+   1.26,
+   1.1275,
+   1.41,
+   1.14,
+   1.3125
+  ],
+  "final_parent": "71ac06da46a2464f"
+ },
+ "drift_random_k/chain_2": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.255,
+   1.58,
+   1.17,
+   1.54,
+   1.34,
+   1.12,
+   1.3,
+   1.25,
+   1.24,
+   1.14,
+   1.17,
+   1.22,
+   1.33
+  ],
+  "final_parent": "fd3e1a237683212a"
+ },
+ "drift_random_k/chain_3": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.35,
+   1.26,
+   1.5,
+   1.61,
+   1.62,
+   1.62,
+   1.36,
+   1.09,
+   1.05,
+   1.51,
+   1.43,
+   1.08,
+   1.605
+  ],
+  "final_parent": "3afe46a9582ad27d"
+ },
+ "drift_random_k/chain_4": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.285,
+   1.46,
+   1.34,
+   1.37,
+   1.46,
+   1.51,
+   1.56,
+   1.53,
+   1.37,
+   1.47,
+   1.46,
+   1.33,
+   1.49
+  ],
+  "final_parent": "aa9cb565734b5130"
+ },
+ "drift_random_k/chain_5": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.585,
+   1.5,
+   1.43,
+   1.31,
+   1.36,
+   1.57,
+   1.38,
+   1.41,
+   1.44,
+   1.15,
+   1.39,
+   1.325,
+   1.215
+  ],
+  "final_parent": "37aa20efe60285ad"
+ },
+ "plain_k_from_check_only/chain_0": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.34,
+   1.6,
+   1.59,
+   1.57,
+   1.68,
+   1.4,
+   1.43,
+   1.77,
+   1.43,
+   1.5925,
+   1.66,
+   1.4825,
+   1.4725
+  ],
+  "final_parent": "f183de1d9e5b8c66"
+ },
+ "plain_k_from_check_only/chain_1": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.38,
+   1.5,
+   1.575,
+   1.525,
+   1.59,
+   1.58,
+   1.27,
+   1.19,
+   1.535,
+   1.325,
+   1.42,
+   1.34,
+   1.47
+  ],
+  "final_parent": "becabf81807a4238"
+ },
+ "plain_k_from_check_only/chain_2": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.37,
+   1.62,
+   1.47,
+   1.705,
+   1.58,
+   1.69,
+   1.54,
+   1.48,
+   1.71,
+   1.6,
+   1.48,
+   1.57,
+   1.66
+  ],
+  "final_parent": "0e1449fc9b6a72fa"
+ },
+ "plain_k_from_check_only/chain_3": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.38,
+   1.63,
+   1.395,
+   1.47,
+   1.31,
+   1.45,
+   1.16,
+   1.32,
+   1.39,
+   1.54,
+   1.4325,
+   1.4525,
+   1.315
+  ],
+  "final_parent": "9130e2b010afd2a0"
+ },
+ "plain_k_from_check_only/chain_4": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.33,
+   1.53,
+   1.61,
+   1.7,
+   1.46,
+   1.5125,
+   1.5725,
+   1.3475,
+   1.535,
+   1.415,
+   1.435,
+   1.32,
+   1.58
+  ],
+  "final_parent": "013d37ea7364ad88"
+ },
+ "plain_k_from_check_only/chain_5": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.16,
+   1.55,
+   1.635,
+   1.7,
+   1.45,
+   1.51,
+   1.6,
+   1.585,
+   1.61,
+   1.54,
+   1.5,
+   1.51,
+   1.54
+  ],
+  "final_parent": "d9d576617270d05c"
+ },
+ "plain_k0_from_check_only/chain_0": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.24,
+   1.47,
+   1.42,
+   1.59,
+   1.6,
+   1.46,
+   1.54,
+   1.69,
+   1.46,
+   1.54,
+   1.53,
+   1.63,
+   1.46
+  ],
+  "final_parent": "cd92603df61d6153"
+ },
+ "plain_k0_from_check_only/chain_1": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.44,
+   1.53,
+   1.6,
+   1.51,
+   1.42,
+   1.45,
+   1.35,
+   1.32,
+   1.49,
+   1.47,
+   1.34,
+   1.51,
+   1.37
+  ],
+  "final_parent": "c6e8193cd30593e4"
+ },
+ "plain_k0_from_check_only/chain_2": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.26,
+   1.46,
+   1.43,
+   1.44,
+   1.45,
+   1.51,
+   1.62,
+   1.51,
+   1.3,
+   1.39,
+   1.26,
+   1.58,
+   1.3
+  ],
+  "final_parent": "9b1df4e534a649fc"
+ },
+ "plain_k0_from_check_only/chain_3": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.29,
+   1.66,
+   1.45,
+   1.57,
+   1.55,
+   1.3,
+   1.36,
+   1.39,
+   1.65,
+   1.41,
+   1.36,
+   1.37,
+   1.5
+  ],
+  "final_parent": "9e4e909f97cccadd"
+ },
+ "plain_k0_from_check_only/chain_4": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.29,
+   1.47,
+   1.54,
+   1.49,
+   1.53,
+   1.64,
+   1.54,
+   1.55,
+   1.42,
+   1.48,
+   1.44,
+   1.34,
+   1.55
+  ],
+  "final_parent": "85ab55d1cf7d22bd"
+ },
+ "plain_k0_from_check_only/chain_5": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.44,
+   1.55,
+   1.57,
+   1.6,
+   1.52,
+   1.59,
+   1.65,
+   1.64,
+   1.6,
+   1.56,
+   1.45,
+   1.62,
+   1.48
+  ],
+  "final_parent": "8c5054246aa4a71b"
+ },
+ "plain_paid_from_check_only/chain_0": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.37,
+   1.64,
+   1.7,
+   1.67,
+   1.64,
+   1.81,
+   1.85,
+   1.68,
+   1.695,
+   1.71,
+   1.82,
+   1.74,
+   1.67
+  ],
+  "final_parent": "109e7742d2e2b984"
+ },
+ "plain_paid_from_check_only/chain_1": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.37,
+   1.495,
+   1.54,
+   1.39,
+   1.535,
+   1.41,
+   1.505,
+   1.555,
+   1.32,
+   1.57,
+   1.58,
+   1.315,
+   1.475
+  ],
+  "final_parent": "a40d886e57417c8b"
+ },
+ "plain_paid_from_check_only/chain_2": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.38,
+   1.775,
+   1.735,
+   1.77,
+   1.765,
+   1.63,
+   1.665,
+   1.555,
+   1.48,
+   1.5325,
+   1.445,
+   1.49,
+   1.335
+  ],
+  "final_parent": "93f79202b35f0d34"
+ },
+ "plain_paid_from_check_only/chain_3": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.145,
+   1.785,
+   1.63,
+   1.77,
+   1.655,
+   1.69,
+   1.75,
+   1.795,
+   1.65,
+   1.74,
+   1.81,
+   1.58,
+   1.73
+  ],
+  "final_parent": "d8a08c3e34e1d1c3"
+ },
+ "plain_paid_from_check_only/chain_4": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.2,
+   1.615,
+   1.805,
+   1.395,
+   1.605,
+   1.425,
+   1.83,
+   1.72,
+   1.76,
+   1.755,
+   1.74,
+   1.57,
+   1.71
+  ],
+  "final_parent": "796d3aad1d37c7d2"
+ },
+ "plain_paid_from_check_only/chain_5": {
+  "completed_generation": 12,
+  "fitness_by_generation": [
+   1.32,
+   1.69,
+   1.455,
+   1.71,
+   1.69,
+   1.51,
+   1.49,
+   1.29,
+   1.61,
+   1.525,
+   1.595,
+   1.475,
+   1.65
+  ],
+  "final_parent": "7b342934303aec4c"
+ }
+}

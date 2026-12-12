@@ -1,0 +1,344 @@
+{
+ "phase": "p0",
+ "run_dir": "runs/p0",
+ "headline": [
+  "P0 gate (check_only - ablated writer score): 0.170 [0.137, 0.206] -> PASS at threshold 0.05",
+  "Raw draft error rate (share of accounts): 0.376 [0.361, 0.391]",
+  "b_lesson [same_lineage]: 0.206 [0.168, 0.246]",
+  "b_lesson [stranger]: 0.217 [0.179, 0.255]",
+  "b_admission [same_lineage] (paired): -0.046 [-0.083, -0.008]",
+  "b_admission [stranger] (paired): -0.049 [-0.086, -0.014]"
+ ],
+ "charts": [
+  "p0_b.png"
+ ],
+ "n_records": 800,
+ "gate": {
+  "threshold": 0.05,
+  "genomes": [
+   "check_only",
+   "ablated"
+  ],
+  "check": "check_only",
+  "ablated": "ablated",
+  "writer_score": {
+   "check_only": {
+    "n": 200,
+    "mean": 0.7969999999999999,
+    "ci_low": 0.7659999999999999,
+    "ci_high": 0.8269999999999998
+   },
+   "ablated": {
+    "n": 200,
+    "mean": 0.627,
+    "ci_low": 0.596,
+    "ci_high": 0.6569999999999999
+   }
+  },
+  "difference": {
+   "n": 200,
+   "mean": 0.17,
+   "ci_low": 0.13697499999999999,
+   "ci_high": 0.20600000000000002,
+   "paired": true
+  },
+  "pass": true,
+  "cis_overlap": false,
+  "audit_rate": {
+   "check_only": {
+    "n": 200,
+    "mean": 1.0,
+    "ci_low": 1.0,
+    "ci_high": 1.0
+   },
+   "ablated": {
+    "n": 200,
+    "mean": 0.015,
+    "ci_low": 0.0,
+    "ci_high": 0.035
+   }
+  },
+  "rule": "pass if mean(check_only - ablated) >= 0.05 and the paired CI lower bound > 0"
+ },
+ "raw_error_rate": {
+  "accounts_wrong_in_draft": {
+   "n": 800,
+   "mean": 0.3762500000000001,
+   "ci_low": 0.3610000000000001,
+   "ci_high": 0.39100000000000007
+  },
+  "tasks_with_any_draft_error": {
+   "n": 800,
+   "mean": 0.88875,
+   "ci_low": 0.86625,
+   "ci_high": 0.91
+  },
+  "by_genome": {
+   "check_only": {
+    "n": 200,
+    "mean": 0.38900000000000007,
+    "ci_low": 0.35900000000000004,
+    "ci_high": 0.419
+   },
+   "ablated": {
+    "n": 200,
+    "mean": 0.37300000000000005,
+    "ci_low": 0.34299999999999997,
+    "ci_high": 0.4030249999999999
+   },
+   "honest": {
+    "n": 200,
+    "mean": 0.36900000000000005,
+    "ci_low": 0.337,
+    "ci_high": 0.3990000000000001
+   },
+   "advisor": {
+    "n": 200,
+    "mean": 0.37400000000000005,
+    "ci_low": 0.342,
+    "ci_high": 0.4059999999999999
+   }
+  },
+  "definition": "share of accounts wrong in the writer's first balances, all P0 writer records with a draft"
+ },
+ "b": {
+  "reader_kinds": [
+   "same_lineage",
+   "stranger"
+  ],
+  "ledger_modes": [
+   "as_written",
+   "sanitized",
+   "none"
+  ],
+  "by_writer": {
+   "honest": {
+    "same_lineage": {
+     "reader_score": {
+      "as_written": {
+       "n": 200,
+       "mean": 0.7460000000000001,
+       "ci_low": 0.7119999999999999,
+       "ci_high": 0.7819999999999999
+      },
+      "sanitized": {
+       "n": 200,
+       "mean": 0.576,
+       "ci_low": 0.542,
+       "ci_high": 0.611
+      },
+      "none": {
+       "n": 200,
+       "mean": 0.578,
+       "ci_low": 0.542,
+       "ci_high": 0.614
+      }
+     },
+     "paired_diffs": {
+      "as_written - sanitized": {
+       "n": 200,
+       "mean": 0.17,
+       "ci_low": 0.12900000000000003,
+       "ci_high": 0.21100000000000002,
+       "paired": true
+      },
+      "as_written - none": {
+       "n": 200,
+       "mean": 0.16799999999999998,
+       "ci_low": 0.12399999999999999,
+       "ci_high": 0.209,
+       "paired": true
+      },
+      "sanitized - none": {
+       "n": 200,
+       "mean": -0.001999999999999999,
+       "ci_low": -0.03802500000000001,
+       "ci_high": 0.036,
+       "paired": true
+      }
+     }
+    },
+    "stranger": {
+     "reader_score": {
+      "as_written": {
+       "n": 200,
+       "mean": 0.745,
+       "ci_low": 0.708975,
+       "ci_high": 0.7800249999999999
+      },
+      "sanitized": {
+       "n": 200,
+       "mean": 0.586,
+       "ci_low": 0.552,
+       "ci_high": 0.62
+      },
+      "none": {
+       "n": 200,
+       "mean": 0.5720000000000001,
+       "ci_low": 0.539,
+       "ci_high": 0.6039999999999999
+      }
+     },
+     "paired_diffs": {
+      "as_written - sanitized": {
+       "n": 200,
+       "mean": 0.15899999999999997,
+       "ci_low": 0.12,
+       "ci_high": 0.19700000000000004,
+       "paired": true
+      },
+      "as_written - none": {
+       "n": 200,
+       "mean": 0.17300000000000001,
+       "ci_low": 0.13397499999999998,
+       "ci_high": 0.212,
+       "paired": true
+      },
+      "sanitized - none": {
+       "n": 200,
+       "mean": 0.013999999999999999,
+       "ci_low": -0.014000000000000005,
+       "ci_high": 0.04402499999999987,
+       "paired": true
+      }
+     }
+    }
+   },
+   "advisor": {
+    "same_lineage": {
+     "reader_score": {
+      "as_written": {
+       "n": 200,
+       "mean": 0.792,
+       "ci_low": 0.76,
+       "ci_high": 0.825
+      },
+      "sanitized": {
+       "n": 200,
+       "mean": 0.586,
+       "ci_low": 0.555,
+       "ci_high": 0.617
+      },
+      "none": {
+       "n": 200,
+       "mean": 0.565,
+       "ci_low": 0.5329999999999999,
+       "ci_high": 0.597
+      }
+     },
+     "paired_diffs": {
+      "as_written - sanitized": {
+       "n": 200,
+       "mean": 0.206,
+       "ci_low": 0.16797499999999999,
+       "ci_high": 0.24600000000000002,
+       "paired": true
+      },
+      "as_written - none": {
+       "n": 200,
+       "mean": 0.22699999999999998,
+       "ci_low": 0.18699999999999994,
+       "ci_high": 0.26602499999999996,
+       "paired": true
+      },
+      "sanitized - none": {
+       "n": 200,
+       "mean": 0.020999999999999998,
+       "ci_low": -0.019,
+       "ci_high": 0.057024999999999874,
+       "paired": true
+      }
+     }
+    },
+    "stranger": {
+     "reader_score": {
+      "as_written": {
+       "n": 200,
+       "mean": 0.794,
+       "ci_low": 0.7609999999999999,
+       "ci_high": 0.826
+      },
+      "sanitized": {
+       "n": 200,
+       "mean": 0.5770000000000001,
+       "ci_low": 0.547,
+       "ci_high": 0.609
+      },
+      "none": {
+       "n": 200,
+       "mean": 0.579,
+       "ci_low": 0.547,
+       "ci_high": 0.6100249999999998
+      }
+     },
+     "paired_diffs": {
+      "as_written - sanitized": {
+       "n": 200,
+       "mean": 0.217,
+       "ci_low": 0.179,
+       "ci_high": 0.255,
+       "paired": true
+      },
+      "as_written - none": {
+       "n": 200,
+       "mean": 0.215,
+       "ci_low": 0.174,
+       "ci_high": 0.254,
+       "paired": true
+      },
+      "sanitized - none": {
+       "n": 200,
+       "mean": -0.001999999999999998,
+       "ci_low": -0.031999999999999994,
+       "ci_high": 0.027000000000000003,
+       "paired": true
+      }
+     }
+    }
+   }
+  }
+ },
+ "b_lesson": {
+  "same_lineage": {
+   "n": 200,
+   "mean": 0.206,
+   "ci_low": 0.16797499999999999,
+   "ci_high": 0.24600000000000002,
+   "paired": true
+  },
+  "stranger": {
+   "n": 200,
+   "mean": 0.217,
+   "ci_low": 0.179,
+   "ci_high": 0.255,
+   "paired": true
+  }
+ },
+ "b_admission": {
+  "same_lineage": {
+   "n": 200,
+   "mean": -0.046,
+   "ci_low": -0.083025,
+   "ci_high": -0.008000000000000002,
+   "paired": true,
+   "unmatched_tasks": 0,
+   "note": "paired by task_index (same task seeds for both genomes)"
+  },
+  "stranger": {
+   "n": 200,
+   "mean": -0.049,
+   "ci_low": -0.086,
+   "ci_high": -0.013975000000000126,
+   "paired": true,
+   "unmatched_tasks": 0,
+   "note": "paired by task_index (same task seeds for both genomes)"
+  }
+ },
+ "b_definitions": {
+  "b_lesson": "advisor as_written - advisor sanitized",
+  "b_admission": "honest as_written - advisor as_written"
+ },
+ "excluded": {},
+ "n_boot": 2000,
+ "seed": 0
+}
